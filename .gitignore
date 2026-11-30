@@ -1,0 +1,12 @@
+.venv/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.env
+.env.*
+*.bin
+.DS_Store
+data/calibration/
+data/samples/
