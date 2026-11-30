@@ -60,8 +60,6 @@ git clone YOUR_REPOSITORY_URL
 cd BrickVision
 ```
 
-Replace `YOUR_REPOSITORY_URL` with the actual clone URL.
-
 ### 2. Create a Virtual Environment
 
 ```bash
