@@ -56,7 +56,7 @@ BrickVision is being developed on macOS. Other operating systems and camera conf
 Copy the repository URL from GitHub and run:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/eyaskin23/BrickVision.git
 cd BrickVision
 ```
 
